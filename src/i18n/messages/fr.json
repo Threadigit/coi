@@ -108,15 +108,15 @@
     "curatorName": "Tolu Adetuyi",
     "curatorRole": "Curateur exécutif",
     "spotlightKicker": "À la une",
-    "spotlightTitle": "Le conteneur maritime",
-    "spotlightAlt": "Un porte-conteneurs chargé par des grues dans un terminal portuaire au coucher du soleil",
-    "spotlightBlurb": "Comment un routier de Caroline du Nord a transformé une simple caisse d'acier en conteneur maritime, l'invention trompeusement simple qui a recâblé le commerce mondial et bâti l'économie moderne.",
-    "spotlightTag": "La révolution du conteneur | 1956–Aujourd'hui",
-    "spotlightLabel": "Regarder Le conteneur maritime",
+    "spotlightTitle": "Fritz Haber",
+    "spotlightAlt": "Fritz Haber devant un champ de blé et des schémas de l'ammoniac",
+    "spotlightBlurb": "Il a trouvé comment transformer l'air en engrais et a aidé à nourrir des milliards de personnes. Il a aussi aidé à amener le gaz toxique sur le champ de bataille. Un documentaire sur la découverte, les décisions et la question de la responsabilité.",
+    "spotlightTag": "Du pain avec de l'air, la mort avec de l'air | 1909–1934",
+    "spotlightLabel": "Regarder Fritz Haber",
     "spotlightChapters": [
-      "Le voyage de l'Ideal X",
-      "La bataille pour la norme",
-      "Le monde dans une caisse"
+      "Du pain avec de l'air",
+      "De la paillasse à l'usine",
+      "La mort avec de l'air"
     ],
     "newsletterKicker": "Le cercle intime",
     "newsletterTitle": "Rejoignez l'avant-garde de la pensée",
@@ -238,6 +238,81 @@
     "archive": "Archives"
   },
   "episodes": {
+    "fritz-haber": {
+      "listTitle": "Du pain avec de l'air, la mort avec de l'air : l'homme qui a nourri le monde et l'a empoisonné",
+      "innovation": "Procédé Haber-Bosch",
+      "blurb": "Fritz Haber a trouvé comment transformer l'air en engrais et a aidé à nourrir des milliards de personnes. Il a aussi aidé à amener le gaz toxique sur le champ de bataille. Voici l'histoire des deux.",
+      "metaTitle": "Fritz Haber : l'homme qui a nourri le monde",
+      "pageTitle": "Fritz Haber : l'homme qui a nourri le monde et l'a empoisonné",
+      "pageDescription": "Comment Fritz Haber a transformé l'azote de l'air en engrais, et pourquoi ce même scientifique est devenu une figure du programme allemand de guerre chimique.",
+      "videoName": "DU PAIN AVEC DE L'AIR, LA MORT AVEC DE L'AIR : l'homme qui a nourri le monde et l'a empoisonné",
+      "videoDescription": "Une découverte qui a aidé à nourrir le monde, et une carrière scientifique liée à l'un des chapitres les plus sombres de la guerre moderne. L'histoire de Fritz Haber, du procédé Haber-Bosch, de Carl Bosch et de BASF, de Clara Immerwahr, et la question de la responsabilité d'un scientifique face à ce que devient sa découverte.",
+      "breadcrumb": "Fritz Haber",
+      "heroAlt": "Fritz Haber devant un champ de blé et des schémas de l'ammoniac",
+      "episodeLabel": "Épisode 005",
+      "range": "1909 - 1934",
+      "title": "Du pain avec de l'air,|<em>la mort avec de l'air</em>",
+      "chips": [
+        "Documentaire",
+        "Le procédé Haber-Bosch"
+      ],
+      "quote": "Quelle responsabilité un scientifique porte-t-il lorsqu'une découverte peut transformer la vie humaine et devenir aussi un instrument de destruction ?",
+      "p1": "Au début du XXe siècle, le monde manquait de terres fertiles. Les cultures avaient besoin d'azote et, bien que l'air en contienne près de quatre-vingts pour cent, personne ne savait comment l'en extraire pour l'utiliser. En 1909, le chimiste allemand Fritz Haber a montré que c'était possible : il a combiné l'azote de l'air avec de l'hydrogène sous chaleur et sous pression pour produire de l'ammoniac. Carl Bosch et BASF ont ensuite fait passer l'idée de la paillasse de laboratoire à l'usine. Le procédé Haber-Bosch a rendu possible la production d'engrais azotés à grande échelle et soutient un système alimentaire qui nourrit aujourd'hui des milliards de personnes.",
+      "p2": "Mais l'histoire de Haber ne s'arrête pas au pain. Lorsque la Première Guerre mondiale éclate, il devient une figure majeure du programme allemand de guerre chimique, et ses travaux contribuent à amener le gaz toxique sur le champ de bataille. Ce film suit la découverte, la percée industrielle, les décisions prises en temps de guerre et les conséquences qui lui ont survécu. Il demande aussi de la rigueur avec l'histoire. Haber est mort en 1934, avant que le régime nazi n'utilise le Zyklon B pour le génocide. Son rôle dans la guerre chimique et l'histoire ultérieure du Zyklon B sont des chapitres distincts, et le film examine cette distinction.",
+      "castTitle": "Les personnes derrière l'histoire",
+      "milestones": [
+        {
+          "alt": "Reconstitution de l'appareil de laboratoire de Haber de 1909 pour synthétiser l'ammoniac",
+          "year": "1909",
+          "title": "Du pain avec de l'air",
+          "text": "Dans son laboratoire de Karlsruhe, Haber a montré que l'azote de l'air et l'hydrogène pouvaient se combiner en ammoniac sous chaleur et sous pression. Ce n'était qu'un appareil de paillasse, mais il résolvait l'un des grands problèmes chimiques de l'époque."
+        },
+        {
+          "alt": "Un champ de blé prêt pour la moisson",
+          "year": "1913",
+          "title": "De la paillasse à l'usine",
+          "text": "Carl Bosch et BASF ont transformé le résultat de laboratoire en procédé industriel fonctionnel. L'ammoniac de synthèse est devenu un engrais produit à grande échelle, et des récoltes que la nature seule n'aurait jamais permises ont commencé à nourrir un monde en croissance."
+        },
+        {
+          "alt": "Fritz Haber au travail dans un laboratoire",
+          "year": "1915",
+          "title": "La mort avec de l'air",
+          "text": "À Ypres, en avril 1915, l'Allemagne a libéré du chlore gazeux sur le champ de bataille, et Haber figurait parmi les scientifiques qui ont dirigé le programme. La chimie qui avait nourri le monde est devenue une arme."
+        }
+      ],
+      "people": [
+        {
+          "alt": "Fritz Haber",
+          "name": "Fritz Haber",
+          "role": "Le chimiste",
+          "text": "Le chimiste allemand qui a fabriqué le premier de l'ammoniac à partir de l'air. Prix Nobel de chimie en 1918, il a aussi dirigé l'effort allemand de guerre chimique. Sa vie contient les deux faits à la fois."
+        },
+        {
+          "alt": "Carl Bosch",
+          "name": "Carl Bosch",
+          "role": "L'ingénieur",
+          "text": "Le chimiste et ingénieur de BASF qui a transformé le résultat de Haber en procédé industriel, en résolvant les problèmes de pressions extrêmes et de matériaux qui l'ont fait fonctionner à grande échelle."
+        },
+        {
+          "alt": "Clara Immerwahr",
+          "name": "Clara Immerwahr",
+          "role": "La chimiste",
+          "text": "Chimiste à part entière et épouse de Haber. On dit souvent qu'elle s'opposait à ses travaux sur les armes chimiques, et elle est morte en mai 1915."
+        }
+      ],
+      "keywords": [
+        "Fritz Haber",
+        "procédé Haber-Bosch",
+        "du pain avec de l'air",
+        "ammoniac de synthèse",
+        "engrais azoté",
+        "Carl Bosch",
+        "Clara Immerwahr",
+        "guerre chimique",
+        "éthique de la science",
+        "documentaire histoire"
+      ]
+    },
     "edison-vs-tesla": {
       "listTitle": "Edison contre Tesla : la guerre impitoyable qui a éclairé le monde",
       "innovation": "Électricité",

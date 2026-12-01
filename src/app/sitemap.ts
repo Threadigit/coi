@@ -56,7 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
           description: xml(e.videoDescription).slice(0, 2000),
           player_loc: `https://www.youtube.com/embed/${id}`,
           content_loc: `https://www.youtube.com/watch?v=${id}`,
-          duration: d.durationSeconds,
+          ...(d.durationSeconds ? { duration: d.durationSeconds } : {}),
           publication_date: d.releaseDate,
           family_friendly: 'yes' as const,
           tag: xml(e.keywords[0]),

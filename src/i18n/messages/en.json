@@ -108,15 +108,15 @@
     "curatorName": "Tolu Adetuyi",
     "curatorRole": "Executive Curator",
     "spotlightKicker": "Current Spotlight",
-    "spotlightTitle": "The Shipping Container",
-    "spotlightAlt": "A container ship being loaded by cranes at a port terminal at sunset",
-    "spotlightBlurb": "How a North Carolina trucker turned a simple steel box into the shipping container, the deceptively plain invention that rewired global trade and built the modern economy.",
-    "spotlightTag": "The Container Revolution | 1956–Present",
-    "spotlightLabel": "Watch The Shipping Container",
+    "spotlightTitle": "Fritz Haber",
+    "spotlightAlt": "Fritz Haber beside a wheat field and ammonia diagrams",
+    "spotlightBlurb": "He found a way to turn the air into fertiliser and helped feed billions. He also helped bring poison gas to the battlefield. A documentary about the discovery, the decisions, and the question of responsibility.",
+    "spotlightTag": "Bread From Air, Death From Air | 1909–1934",
+    "spotlightLabel": "Watch Fritz Haber",
     "spotlightChapters": [
-      "The Voyage of the Ideal X",
-      "The Battle for the Standard",
-      "The World in a Box"
+      "Bread From Air",
+      "From Bench to Factory",
+      "Death From Air"
     ],
     "newsletterKicker": "The Inner Circle",
     "newsletterTitle": "Join the Vanguard of Thought",
@@ -238,6 +238,81 @@
     "archive": "Archive"
   },
   "episodes": {
+    "fritz-haber": {
+      "listTitle": "Bread From Air, Death From Air: The Man Who Fed the World and Poisoned It",
+      "innovation": "Haber-Bosch Process",
+      "blurb": "Fritz Haber found a way to turn the air into fertiliser and helped feed billions. He also helped bring poison gas to the battlefield. This is the story of both.",
+      "metaTitle": "Fritz Haber: Bread From Air, Death From Air",
+      "pageTitle": "Fritz Haber: The Man Who Fed the World and Poisoned It",
+      "pageDescription": "How Fritz Haber turned nitrogen from the air into ammonia and fertiliser, and why the same scientist became a leading figure in Germany's chemical warfare programme.",
+      "videoName": "BREAD FROM AIR, DEATH FROM AIR: The Man Who Fed the World and Poisoned It",
+      "videoDescription": "A discovery that helped feed the world, and a scientific career entangled with one of the darkest chapters in modern warfare. The story of Fritz Haber, the Haber-Bosch process, Carl Bosch and BASF, Clara Immerwahr, and the question of what responsibility a scientist carries for what a discovery becomes.",
+      "breadcrumb": "Fritz Haber",
+      "heroAlt": "Fritz Haber beside a wheat field and ammonia diagrams",
+      "episodeLabel": "Episode 005",
+      "range": "1909 - 1934",
+      "title": "Bread From Air,|<em>Death From Air</em>",
+      "chips": [
+        "Feature Documentary",
+        "The Haber-Bosch Process"
+      ],
+      "quote": "What responsibility does a scientist carry when a discovery can transform human life and also become an instrument of destruction?",
+      "p1": "In the early twentieth century, the world was running out of fertile land. Crops needed nitrogen, and although the air is almost eighty percent nitrogen, no one knew how to pull it out and put it to work. In 1909 the German chemist Fritz Haber showed that it could be done, combining nitrogen from the air with hydrogen under heat and pressure to make ammonia. Carl Bosch and BASF then carried the idea from the laboratory bench to an industrial plant. The Haber-Bosch process made nitrogen fertiliser possible at scale and underpins a food system that now feeds billions.",
+      "p2": "But Haber's story does not end with bread. When the First World War began, he became a leading figure in Germany's chemical warfare programme, and his work helped bring poison gas onto the battlefield. This film follows the discovery, the industrial breakthrough, the wartime decisions, and the consequences that outlived him. It also asks for care with the history. Haber died in 1934, before the Nazi regime used Zyklon B for genocide. His role in chemical warfare and the later history of Zyklon B are distinct chapters, and the film examines that distinction.",
+      "castTitle": "The People Behind the Story",
+      "milestones": [
+        {
+          "alt": "A reconstruction of Haber's 1909 laboratory apparatus for synthesising ammonia",
+          "year": "1909",
+          "title": "Bread From Air",
+          "text": "In his laboratory in Karlsruhe, Haber showed that nitrogen from the air and hydrogen could be made to combine into ammonia under heat and pressure. It was a bench apparatus, but it solved one of the great chemical problems of the age."
+        },
+        {
+          "alt": "A wheat field ready for harvest",
+          "year": "1913",
+          "title": "From Bench to Factory",
+          "text": "Carl Bosch and BASF turned the laboratory result into a working industrial process. Synthetic ammonia became fertiliser at scale, and harvests that nature alone could never have supported began to feed a growing world."
+        },
+        {
+          "alt": "Fritz Haber at work in a laboratory",
+          "year": "1915",
+          "title": "Death From Air",
+          "text": "At Ypres in April 1915, Germany released chlorine gas on the battlefield, and Haber was among the scientists who led the programme. The same chemistry that fed the world was turned into a weapon."
+        }
+      ],
+      "people": [
+        {
+          "alt": "Fritz Haber",
+          "name": "Fritz Haber",
+          "role": "The Chemist",
+          "text": "The German chemist who first made ammonia from the air. He won the Nobel Prize in Chemistry in 1918 and also led Germany's chemical warfare effort. His life holds both facts at once."
+        },
+        {
+          "alt": "Carl Bosch",
+          "name": "Carl Bosch",
+          "role": "The Engineer",
+          "text": "The BASF chemist and engineer who turned Haber's bench result into an industrial process, solving the extreme pressures and materials problems that made it work at scale."
+        },
+        {
+          "alt": "Clara Immerwahr",
+          "name": "Clara Immerwahr",
+          "role": "The Chemist",
+          "text": "A chemist in her own right and Haber's wife. She is widely said to have opposed his work on chemical weapons, and she died in May 1915."
+        }
+      ],
+      "keywords": [
+        "Fritz Haber",
+        "Haber-Bosch process",
+        "bread from air",
+        "synthetic ammonia",
+        "nitrogen fertiliser",
+        "Carl Bosch",
+        "Clara Immerwahr",
+        "chemical warfare",
+        "ethics of science",
+        "history documentary"
+      ]
+    },
     "edison-vs-tesla": {
       "listTitle": "Edison vs. Tesla: The Ruthless War That Lit the World",
       "innovation": "Electricity",

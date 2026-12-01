@@ -13,8 +13,9 @@ export interface EpisodeData {
    * reader's language.
    */
   videoIds?: Partial<Record<Locale, string>>;
-  durationSeconds: number;
-  durationIso: string;
+  /** Running time. Leave both out until known; the schema and sitemap then omit duration. */
+  durationSeconds?: number;
+  durationIso?: string;
   releaseDate: string;
   keywords: string[];
   thumbs: string[];
@@ -27,6 +28,18 @@ export interface EpisodeData {
 }
 
 export const episodeData: Record<string, EpisodeData> = {
+  "fritz-haber": {
+    slug: "fritz-haber",
+    videoId: "HuToNIatJCs",
+    releaseDate: "2026-12-01",
+    keywords: ["Fritz Haber", "Haber-Bosch process", "bread from air", "synthetic ammonia", "nitrogen fertiliser", "Carl Bosch", "BASF", "Clara Immerwahr", "chemical warfare", "poison gas", "Second Battle of Ypres", "Nobel Prize in Chemistry 1918", "ethics of science", "innovation documentary", "Chronicles of Innovation"],
+    thumbs: ["/haber-hero.jpg", "/ep5-ammonia-1909.jpg"],
+    about: [{"type": "Person", "name": "Fritz Haber", "sameAs": "https://en.wikipedia.org/wiki/Fritz_Haber"}, {"type": "Person", "name": "Carl Bosch", "sameAs": "https://en.wikipedia.org/wiki/Carl_Bosch"}, {"type": "Person", "name": "Clara Immerwahr", "sameAs": "https://en.wikipedia.org/wiki/Clara_Immerwahr"}, {"type": "Thing", "name": "Haber-Bosch process", "sameAs": "https://en.wikipedia.org/wiki/Haber_process"}],
+    heroImage: "/haber-hero.jpg",
+    chipIcons: ["theaters", "agriculture"],
+    milestoneImages: [{"src": "/ep5-ammonia-1909.jpg", "contain": false}, {"src": "/ep5-wheat.jpg", "contain": false}, {"src": "/ep5-lab.jpg", "contain": false}],
+    peopleImages: ["/ep5-haber.jpg", "/ep5-bosch.jpg", "/ep5-immerwahr.jpg"],
+  },
   "shipping-container": {
     slug: "shipping-container",
     videoId: "xprFFq5yy1k",

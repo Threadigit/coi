@@ -42,9 +42,9 @@ export default function Footer({ lang, t }: { lang: Locale; t: FooterText }) {
   ];
   const link = 'py-1 text-on-surface/60 transition-colors hover:text-on-surface';
   return (
-    <footer className="relative mt-24 border-t border-white/[0.07] bg-surface-container-lowest">
+    <footer className="relative border-t border-white/[0.07] bg-surface-container-lowest">
       <div className="hairline absolute inset-x-0 top-0" aria-hidden="true" />
-      <div className="mx-auto max-w-[1600px] px-5 md:px-12 pt-14 pb-[max(2.5rem,env(safe-area-inset-bottom))]">
+      <div className="mx-auto max-w-[1600px] px-5 md:px-12 pt-16 md:pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))]">
         <div className="flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
             <div className="font-headline italic text-primary text-2xl tracking-[-0.01em]">Chronicles of Innovation</div>

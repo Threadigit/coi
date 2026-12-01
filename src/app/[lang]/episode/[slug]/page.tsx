@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       url: localizedPath(lang, path),
       siteName: "Chronicles of Innovation",
       releaseDate: d.releaseDate,
-      duration: d.durationSeconds,
+      ...(d.durationSeconds ? { duration: d.durationSeconds } : {}),
       series: "Chronicles of Innovation",
       tags: d.keywords,
       images: socialImages(lang, e.heroAlt, `/${lang}${path}/opengraph-image`).openGraph,
@@ -95,7 +95,7 @@ export default async function EpisodePage({ params }: { params: Promise<Params> 
         "description": e.videoDescription,
         "thumbnailUrl": [`https://i.ytimg.com/vi/${videoIdFor(d, lang)}/maxresdefault.jpg`, ...d.thumbs.map((t) => `${SITE}${t}`)],
         "uploadDate": d.releaseDate,
-        "duration": d.durationIso,
+        ...(d.durationIso ? { "duration": d.durationIso } : {}),
         "contentUrl": plainWatch,
         "embedUrl": `https://www.youtube.com/embed/${videoIdFor(d, lang)}`,
         "inLanguage": videoLang,
@@ -109,7 +109,7 @@ export default async function EpisodePage({ params }: { params: Promise<Params> 
         },
         "isPartOf": { "@type": "CreativeWorkSeries", "name": "Chronicles of Innovation", "url": SITE },
         "about": d.about.map((a) => ({ "@type": a.type, "name": a.name, "sameAs": a.sameAs })),
-        ...(d.chapters && e.chapterTitles
+        ...(d.chapters && e.chapterTitles && d.durationSeconds
           ? {
               "hasPart": d.chapters.map((c, i) => ({
                 "@type": "Clip",

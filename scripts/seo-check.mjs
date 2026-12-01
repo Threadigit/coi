@@ -15,7 +15,7 @@ const HTML_LANG = { en: 'en', es: 'es', fr: 'fr', zh: 'zh-Hans' };
 // Countries targeted per language (keep in step with localeMeta.regions in src/i18n/config.ts).
 const REGIONS = { en: ['US', 'GB', 'CA', 'AU', 'IE', 'NG', 'GH', 'KE', 'ZA', 'IN'], es: ['ES', 'MX', 'AR', 'CO', 'CL', 'PE', 'US'], fr: ['FR', 'BE', 'CA', 'CH', 'SN', 'CI', 'CM'], zh: ['CN', 'SG'] };
 const PAGES = ['/', '/archive', '/timeline', '/about', '/privacy', '/terms',
-  '/episode/edison-vs-tesla', '/episode/penicillin', '/episode/wright-brothers', '/episode/shipping-container'];
+  '/episode/edison-vs-tesla', '/episode/penicillin', '/episode/wright-brothers', '/episode/shipping-container', '/episode/fritz-haber'];
 const UA = { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' };
 
 const loc = (l, p) => (l === 'en' ? p : p === '/' ? `/${l}` : `/${l}${p}`);
@@ -181,10 +181,12 @@ for (const l of LOCALES) {
     if (withAlt < expected * perUrl) fail('/sitemap.xml', `only ${withAlt} hreflang links, expected ${expected * perUrl}`);
     if (/&(?!amp;|lt;|gt;|quot;|apos;|#)/.test(r.text)) fail('/sitemap.xml', 'unescaped & makes the XML invalid');
     const vids = (r.text.match(/<video:video>/g) || []).length;
-    if (vids !== 4 * LOCALES.length) fail('/sitemap.xml', `${vids} video entries, expected ${4 * LOCALES.length}`);
-    for (const tag of ['video:title', 'video:thumbnail_loc', 'video:description', 'video:player_loc', 'video:duration']) {
+    if (vids !== 5 * LOCALES.length) fail('/sitemap.xml', `${vids} video entries, expected ${5 * LOCALES.length}`);
+    for (const tag of ['video:title', 'video:thumbnail_loc', 'video:description', 'video:player_loc']) {
       if ((r.text.match(new RegExp(`<${tag}>`, 'g')) || []).length !== vids) fail('/sitemap.xml', `video entries missing ${tag}`);
     }
+    const timed = (r.text.match(/<video:duration>/g) || []).length;
+    if (timed < vids) note('/sitemap.xml', `${vids - timed} video entries have no duration yet (add durationSeconds in episode-data.ts)`);
     if (!/<video:video>/.test(r.text)) note('/sitemap.xml', 'no video entries');
     if (!/<image:image>/.test(r.text)) note('/sitemap.xml', 'no image entries');
     // every URL in the sitemap resolves on this server

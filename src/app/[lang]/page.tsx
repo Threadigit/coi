@@ -30,7 +30,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const m = getMessages(lang);
   const t = m.home;
   const episodes = getEpisodes(lang);
-  const spotlight = episodes.find((e) => e.slug === "shipping-container")!;
+  const spotlight = episodes[0]; // the newest episode
   const eraLabel = (id: string) => m.eras[id as keyof typeof m.eras].label;
   const heroVideo = videoIdFor(episodeData["edison-vs-tesla"], lang);
 
@@ -208,13 +208,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* Scene 4: current spotlight */}
       <section className="scene">
         <Link
-          href={localizedPath(lang, "/episode/shipping-container")}
+          href={localizedPath(lang, spotlight.href)}
           aria-label={t.spotlightLabel}
           className="group relative flex min-h-[100svh] items-end overflow-hidden"
         >
           <div className="absolute inset-0 overflow-hidden">
             <Image
-              src="/container-hero.jpg"
+              src={spotlight.heroImage}
               alt={t.spotlightAlt}
               fill
               sizes="100vw"

@@ -32,6 +32,19 @@ export const eraIds: EraId[] = ["industrial", "atomic", "digital"];
 // Newest first.
 export const episodeBases: EpisodeBase[] = [
   {
+    slug: "fritz-haber",
+    href: "/episode/fritz-haber",
+    videoId: "HuToNIatJCs",
+    icon: "agriculture",
+    year: 1909,
+    era: "industrial",
+    heroImage: "/haber-hero.jpg",
+    publishedAt: "2026-12-01",
+    thumbnail: "https://i.ytimg.com/vi/HuToNIatJCs/maxresdefault.jpg",
+    categories: ["industrial"],
+    keywords: ["fritz haber", "haber bosch", "bread from air", "ammonia", "fertiliser", "fertilizer", "carl bosch", "clara immerwahr", "chemical warfare", "poison gas", "nitrogen", "agriculture", "ethics"],
+  },
+  {
     slug: "shipping-container",
     href: "/episode/shipping-container",
     videoId: "xprFFq5yy1k",

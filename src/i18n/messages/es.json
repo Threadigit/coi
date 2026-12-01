@@ -108,15 +108,15 @@
     "curatorName": "Tolu Adetuyi",
     "curatorRole": "Curador ejecutivo",
     "spotlightKicker": "En el centro de atención",
-    "spotlightTitle": "El contenedor marítimo",
-    "spotlightAlt": "Un buque portacontenedores cargado por grúas en una terminal portuaria al atardecer",
-    "spotlightBlurb": "Cómo un camionero de Carolina del Norte convirtió una simple caja de acero en el contenedor marítimo, la invención engañosamente sencilla que reconectó el comercio mundial y construyó la economía moderna.",
-    "spotlightTag": "La revolución del contenedor | 1956–Presente",
-    "spotlightLabel": "Ver El contenedor marítimo",
+    "spotlightTitle": "Fritz Haber",
+    "spotlightAlt": "Fritz Haber junto a un campo de trigo y diagramas del amoníaco",
+    "spotlightBlurb": "Encontró la forma de convertir el aire en fertilizante y ayudó a alimentar a miles de millones. También ayudó a llevar el gas venenoso al campo de batalla. Un documental sobre el descubrimiento, las decisiones y la pregunta por la responsabilidad.",
+    "spotlightTag": "Pan del aire, muerte del aire | 1909–1934",
+    "spotlightLabel": "Ver Fritz Haber",
     "spotlightChapters": [
-      "El viaje del Ideal X",
-      "La batalla por el estándar",
-      "El mundo en una caja"
+      "Pan del aire",
+      "Del laboratorio a la fábrica",
+      "Muerte del aire"
     ],
     "newsletterKicker": "El círculo íntimo",
     "newsletterTitle": "Únete a la vanguardia del pensamiento",
@@ -238,6 +238,81 @@
     "archive": "Archivo"
   },
   "episodes": {
+    "fritz-haber": {
+      "listTitle": "Pan del aire, muerte del aire: el hombre que alimentó al mundo y lo envenenó",
+      "innovation": "Proceso Haber-Bosch",
+      "blurb": "Fritz Haber encontró la forma de convertir el aire en fertilizante y ayudó a alimentar a miles de millones. También ayudó a llevar el gas venenoso al campo de batalla. Esta es la historia de ambas cosas.",
+      "metaTitle": "Fritz Haber: pan del aire, muerte del aire",
+      "pageTitle": "Fritz Haber: el hombre que alimentó al mundo y lo envenenó",
+      "pageDescription": "Cómo Fritz Haber convirtió el nitrógeno del aire en fertilizante, y por qué el mismo científico fue una figura clave del programa alemán de guerra química.",
+      "videoName": "PAN DEL AIRE, MUERTE DEL AIRE: el hombre que alimentó al mundo y lo envenenó",
+      "videoDescription": "Un descubrimiento que ayudó a alimentar al mundo y una carrera científica ligada a uno de los capítulos más oscuros de la guerra moderna. La historia de Fritz Haber, el proceso Haber-Bosch, Carl Bosch y BASF, Clara Immerwahr, y la pregunta sobre qué responsabilidad tiene un científico por aquello en lo que se convierte su descubrimiento.",
+      "breadcrumb": "Fritz Haber",
+      "heroAlt": "Fritz Haber junto a un campo de trigo y diagramas del amoníaco",
+      "episodeLabel": "Episodio 005",
+      "range": "1909 - 1934",
+      "title": "Pan del aire,|<em>muerte del aire</em>",
+      "chips": [
+        "Documental de larga duración",
+        "El proceso Haber-Bosch"
+      ],
+      "quote": "¿Qué responsabilidad tiene un científico cuando un descubrimiento puede transformar la vida humana y también convertirse en un instrumento de destrucción?",
+      "p1": "A comienzos del siglo XX, el mundo se estaba quedando sin tierra fértil. Los cultivos necesitaban nitrógeno y, aunque el aire es casi ochenta por ciento nitrógeno, nadie sabía cómo extraerlo y aprovecharlo. En 1909, el químico alemán Fritz Haber demostró que era posible: combinó nitrógeno del aire con hidrógeno bajo calor y presión para obtener amoníaco. Después, Carl Bosch y BASF llevaron la idea del banco de laboratorio a una planta industrial. El proceso Haber-Bosch hizo posible fabricar fertilizante nitrogenado a gran escala y sostiene un sistema alimentario que hoy alimenta a miles de millones de personas.",
+      "p2": "Pero la historia de Haber no termina con el pan. Cuando estalló la Primera Guerra Mundial, se convirtió en una figura destacada del programa alemán de guerra química, y su trabajo ayudó a llevar el gas venenoso al campo de batalla. Este documental sigue el descubrimiento, el avance industrial, las decisiones en tiempos de guerra y las consecuencias que lo sobrevivieron. También pide cuidado con la historia. Haber murió en 1934, antes de que el régimen nazi usara el Zyklon B para el genocidio. Su papel en la guerra química y la historia posterior del Zyklon B son capítulos distintos, y el documental examina esa distinción.",
+      "castTitle": "Las personas detrás de la historia",
+      "milestones": [
+        {
+          "alt": "Reconstrucción del aparato de laboratorio de Haber de 1909 para sintetizar amoníaco",
+          "year": "1909",
+          "title": "Pan del aire",
+          "text": "En su laboratorio de Karlsruhe, Haber demostró que el nitrógeno del aire y el hidrógeno podían combinarse para formar amoníaco bajo calor y presión. Era un aparato de mesa, pero resolvía uno de los grandes problemas químicos de la época."
+        },
+        {
+          "alt": "Un campo de trigo listo para la cosecha",
+          "year": "1913",
+          "title": "Del laboratorio a la fábrica",
+          "text": "Carl Bosch y BASF convirtieron el resultado de laboratorio en un proceso industrial funcional. El amoníaco sintético pasó a ser fertilizante a gran escala, y cosechas que la naturaleza por sí sola nunca habría sostenido comenzaron a alimentar a un mundo en crecimiento."
+        },
+        {
+          "alt": "Fritz Haber trabajando en un laboratorio",
+          "year": "1915",
+          "title": "Muerte del aire",
+          "text": "En Ypres, en abril de 1915, Alemania liberó cloro gaseoso en el campo de batalla, y Haber fue uno de los científicos que dirigieron el programa. La misma química que alimentó al mundo se convirtió en un arma."
+        }
+      ],
+      "people": [
+        {
+          "alt": "Fritz Haber",
+          "name": "Fritz Haber",
+          "role": "El químico",
+          "text": "El químico alemán que logró por primera vez fabricar amoníaco a partir del aire. Ganó el Premio Nobel de Química en 1918 y también dirigió el esfuerzo alemán de guerra química. Su vida contiene ambos hechos a la vez."
+        },
+        {
+          "alt": "Carl Bosch",
+          "name": "Carl Bosch",
+          "role": "El ingeniero",
+          "text": "El químico e ingeniero de BASF que convirtió el resultado de Haber en un proceso industrial, resolviendo los problemas de presiones extremas y de materiales que lo hicieron funcionar a gran escala."
+        },
+        {
+          "alt": "Clara Immerwahr",
+          "name": "Clara Immerwahr",
+          "role": "La química",
+          "text": "Química por mérito propio y esposa de Haber. Se dice con frecuencia que se opuso a su trabajo en armas químicas, y murió en mayo de 1915."
+        }
+      ],
+      "keywords": [
+        "Fritz Haber",
+        "proceso Haber-Bosch",
+        "pan del aire",
+        "amoníaco sintético",
+        "fertilizante nitrogenado",
+        "Carl Bosch",
+        "Clara Immerwahr",
+        "guerra química",
+        "ética de la ciencia",
+        "documental de historia"
+      ]
+    },
     "edison-vs-tesla": {
       "listTitle": "Edison contra Tesla: la guerra despiadada que iluminó el mundo",
       "innovation": "Electricidad",

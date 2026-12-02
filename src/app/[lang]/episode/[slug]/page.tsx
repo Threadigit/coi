@@ -9,6 +9,7 @@ import { locales, localeMeta, localizedPath, type Locale } from "@/i18n/config";
 import { getLocale, pageAlternates, absoluteUrl, SITE, ogLocales, socialImages } from "@/i18n/page";
 import { rich, plain } from "@/i18n/rich";
 import { embedUrl, hasDedicatedVideo, videoIdFor, watchUrl } from "@/i18n/video";
+import ShareButtons from "@/components/ShareButtons";
 
 type EpisodeText = {
   metaTitle: string; pageTitle: string; pageDescription: string; videoName: string; videoDescription: string;
@@ -196,7 +197,9 @@ export default async function EpisodePage({ params }: { params: Promise<Params> 
               allowFullScreen
             />
           </div>
-          <div className="h-14 md:h-24" aria-hidden="true"></div>
+          <div className="max-w-[1600px] mx-auto px-5 md:px-12 pt-10 md:pt-14 pb-14 md:pb-24">
+            <ShareButtons url={absoluteUrl(lang, path)} title={e.pageTitle} t={u} />
+          </div>
         </section>
 
         {/* Narrative Section */}

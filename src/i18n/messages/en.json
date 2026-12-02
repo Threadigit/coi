@@ -1,13 +1,13 @@
 {
   "meta": {
     "siteName": "Chronicles of Innovation",
-    "defaultTitle": "Chronicles of Innovation | Premium Documentary Series on Innovation",
+    "defaultTitle": "Chronicles of Innovation | Documentary Series on Innovation",
     "titleTemplate": "%s | Chronicles of Innovation",
-    "description": "A premium documentary series on the innovations that shaped humanity, from the Industrial Revolution to the Digital Age.",
-    "ogDescription": "The premium documentary series for innovation stories across the world. Exploring the breakthroughs that shaped humanity.",
+    "description": "A documentary series on the innovations that shaped humanity, from the Industrial Revolution to the Digital Age.",
+    "ogDescription": "The documentary series for innovation stories across the world. Exploring the breakthroughs that shaped humanity.",
     "twitterTitle": "Chronicles of Innovation | Innovation Documentary Series",
-    "twitterDescription": "The premium documentary series for innovation stories across the world.",
-    "homeDescription": "Premium documentaries on the innovations that shaped humanity: electricity, flight, penicillin, the shipping container and more.",
+    "twitterDescription": "The documentary series for innovation stories across the world.",
+    "homeDescription": "Documentaries on the innovations that shaped humanity: electricity, flight, penicillin, the shipping container and more.",
     "archiveTitle": "The Archive",
     "archiveDescription": "Search and explore our curated archive of human progress, spanning the Industrial, Atomic, and Digital eras.",
     "timelineTitle": "The Chronicle: A Timeline of Innovation",
@@ -29,7 +29,7 @@
       "Chronicles of Innovation",
       "innovation stories"
     ],
-    "ogImageAlt": "Chronicles of Innovation, the premium documentary series on the innovations that shaped the modern world"
+    "ogImageAlt": "Chronicles of Innovation, the documentary series on the innovations that shaped the modern world"
   },
   "nav": {
     "home": "Home",
@@ -94,7 +94,7 @@
     "biotech": "Biotech"
   },
   "home": {
-    "heroKicker": "Era I: The Age of Electricity",
+    "heroKicker": "The Industrial Age | Episode 001",
     "heroTitle": "Light Bulb & Electricity:|Edison vs Tesla's <em>Hidden Battle</em>",
     "heroBlurb": "The current that powers your world was decided by war. Explore the bitter rivalry between Thomas Edison and Nikola Tesla, the battle to light humanity and own the future.",
     "heroAlt": "Thomas Edison's machine shop, lit by early electric lamps",
@@ -132,7 +132,10 @@
     "alreadyText": "Your email is already securely recorded in our ledger.",
     "another": "Subscribe another",
     "different": "Subscribe a different email",
-    "error": "Something went wrong. Please try again."
+    "error": "Something went wrong. Please try again.",
+    "note": "One email per new episode. No spam.",
+    "privacyPrefix": "See our",
+    "privacyLink": "Privacy Policy"
   },
   "archive": {
     "kicker": "The Archive",
@@ -235,7 +238,13 @@
     "joinDiscussion": "Join the Discussion",
     "jobTitle": "Executive Curator & Founder",
     "home": "Home",
-    "archive": "Archive"
+    "archive": "Archive",
+    "shareLabel": "Share this episode",
+    "shareWhatsApp": "WhatsApp",
+    "shareX": "X",
+    "shareLinkedIn": "LinkedIn",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied"
   },
   "episodes": {
     "fritz-haber": {

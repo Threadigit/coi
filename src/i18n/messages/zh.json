@@ -1,20 +1,20 @@
 {
   "meta": {
     "siteName": "Chronicles of Innovation",
-    "defaultTitle": "Chronicles of Innovation | 讲述创新故事的高端纪录片系列",
+    "defaultTitle": "Chronicles of Innovation | 讲述创新故事的纪录片系列",
     "titleTemplate": "%s | Chronicles of Innovation",
-    "description": "讲述全球创新故事的高端纪录片系列。从工业革命到数字时代，探寻塑造人类的突破性创新。",
-    "ogDescription": "讲述全球创新故事的高端纪录片系列。探索塑造人类的重大突破。",
+    "description": "讲述全球创新故事的纪录片系列。从工业革命到数字时代，探寻塑造人类的突破性创新。",
+    "ogDescription": "讲述全球创新故事的纪录片系列。探索塑造人类的重大突破。",
     "twitterTitle": "Chronicles of Innovation | 创新纪录片系列",
-    "twitterDescription": "讲述全球创新故事的高端纪录片系列。",
-    "homeDescription": "讲述全球创新故事的高端纪录片系列。从工业革命到数字时代，我们记录那些塑造人类的突破性创新。",
+    "twitterDescription": "讲述全球创新故事的纪录片系列。",
+    "homeDescription": "讲述全球创新故事的纪录片系列。从工业革命到数字时代，我们记录那些塑造人类的突破性创新。",
     "archiveTitle": "档案库",
     "archiveDescription": "搜索并探索我们精心策划的人类进步档案，涵盖工业、原子与数字时代的突破性创新与关键人物。",
     "timelineTitle": "编年史：创新时间线",
     "timelineDescription": "一场穿越现代世界奠基突破的旅程：电力、飞行、青霉素、集装箱等，跨越工业、原子与数字时代。",
     "timelineShortDescription": "一场穿越现代世界奠基突破的旅程，跨越工业、原子与数字时代。",
     "aboutTitle": "Tolu Adetuyi，执行策展人兼创始人 | Chronicles of Innovation",
-    "aboutDescription": "认识 Tolu Adetuyi，Chronicles of Innovation 的执行策展人兼创始人。这部高端纪录片系列讲述塑造现代世界的创新。",
+    "aboutDescription": "认识 Tolu Adetuyi，Chronicles of Innovation 的执行策展人兼创始人。这部纪录片系列讲述塑造现代世界的创新。",
     "privacyTitle": "隐私政策",
     "privacyDescription": "了解 Chronicles of Innovation 如何收集、使用和保护您的个人信息，包括订阅邮箱和嵌入视频的相关说明。",
     "termsTitle": "服务条款",
@@ -29,7 +29,7 @@
       "Chronicles of Innovation",
       "创新故事"
     ],
-    "ogImageAlt": "Chronicles of Innovation，讲述塑造现代世界的创新的高端纪录片系列"
+    "ogImageAlt": "Chronicles of Innovation，讲述塑造现代世界的创新的纪录片系列"
   },
   "nav": {
     "home": "首页",
@@ -94,7 +94,7 @@
     "biotech": "生物科技"
   },
   "home": {
-    "heroKicker": "第一纪元：电力时代",
+    "heroKicker": "工业时代 | 第 001 集",
     "heroTitle": "灯泡与电力：|爱迪生与特斯拉的<em>隐秘之战</em>",
     "heroBlurb": "照亮你世界的电流，是由一场战争决定的。探寻托马斯·爱迪生与尼古拉·特斯拉之间惨烈的对决，一场为照亮人类、掌控未来而战的较量。",
     "heroAlt": "托马斯·爱迪生的机械工坊，由早期电灯照亮",
@@ -132,7 +132,10 @@
     "alreadyText": "您的邮箱已安全记录在我们的名册中。",
     "another": "再订阅一个",
     "different": "订阅其他邮箱",
-    "error": "出了点问题，请重试。"
+    "error": "出了点问题，请重试。",
+    "note": "每集新节目一封邮件，绝无垃圾邮件。",
+    "privacyPrefix": "查看我们的",
+    "privacyLink": "隐私政策"
   },
   "archive": {
     "kicker": "档案库",
@@ -235,7 +238,13 @@
     "joinDiscussion": "加入讨论",
     "jobTitle": "执行策展人兼创始人",
     "home": "首页",
-    "archive": "档案库"
+    "archive": "档案库",
+    "shareLabel": "分享本集",
+    "shareWhatsApp": "WhatsApp",
+    "shareX": "X",
+    "shareLinkedIn": "LinkedIn",
+    "copyLink": "复制链接",
+    "linkCopied": "链接已复制"
   },
   "episodes": {
     "fritz-haber": {

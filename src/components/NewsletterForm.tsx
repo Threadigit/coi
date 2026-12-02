@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useLocale } from '@/i18n/context';
+import LocalizedLink from '@/i18n/Link';
 
 export default function NewsletterForm() {
   const { ui } = useLocale();
@@ -67,6 +68,7 @@ export default function NewsletterForm() {
   }
 
   return (
+    <div className="w-full">
     <form onSubmit={handleSubmit} className="relative mx-auto flex w-full max-w-xl flex-col gap-3 sm:flex-row sm:items-stretch sm:gap-0 mb-6">
       <label htmlFor="newsletter-email" className="sr-only">{t.label}</label>
       <input
@@ -95,5 +97,11 @@ export default function NewsletterForm() {
         <span role="alert" className="text-red-400 text-xs absolute inset-x-0 top-full mt-3">{errorMessage}</span>
       )}
     </form>
+    <p className={`mx-auto -mt-2 mb-2 max-w-xl text-center text-[13px] leading-relaxed text-on-surface/55 ${status === 'error' ? 'invisible' : ''}`}>
+      {t.note}{' '}
+      {t.privacyPrefix}{' '}
+      <LocalizedLink href="/privacy" className="underline underline-offset-4 hover:text-primary">{t.privacyLink}</LocalizedLink>.
+    </p>
+    </div>
   );
 }

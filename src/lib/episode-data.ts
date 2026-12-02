@@ -38,7 +38,7 @@ export const episodeData: Record<string, EpisodeData> = {
     thumbs: ["/haber-hero.jpg", "/ep5-ammonia-1909.jpg"],
     about: [{"type": "Person", "name": "Fritz Haber", "sameAs": "https://en.wikipedia.org/wiki/Fritz_Haber"}, {"type": "Person", "name": "Carl Bosch", "sameAs": "https://en.wikipedia.org/wiki/Carl_Bosch"}, {"type": "Person", "name": "Clara Immerwahr", "sameAs": "https://en.wikipedia.org/wiki/Clara_Immerwahr"}, {"type": "Thing", "name": "Haber-Bosch process", "sameAs": "https://en.wikipedia.org/wiki/Haber_process"}],
     heroImage: "/haber-hero.jpg",
-    chipIcons: ["timer", "agriculture"],
+    chipIcons: ["timer", "experiment"],
     milestoneImages: [{"src": "/ep5-ammonia-1909.jpg", "contain": false}, {"src": "/ep5-wheat.jpg", "contain": false}, {"src": "/ep5-lab.jpg", "contain": false}],
     peopleImages: ["/ep5-haber.jpg", "/ep5-bosch.jpg", "/ep5-immerwahr.jpg"],
   },

@@ -35,7 +35,7 @@ export const episodeBases: EpisodeBase[] = [
     slug: "fritz-haber",
     href: "/episode/fritz-haber",
     videoId: "HuToNIatJCs",
-    icon: "agriculture",
+    icon: "experiment",
     year: 1909,
     era: "industrial",
     heroImage: "/haber-hero.jpg",

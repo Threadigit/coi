@@ -1,13 +1,13 @@
 {
   "meta": {
     "siteName": "Chronicles of Innovation",
-    "defaultTitle": "Chronicles of Innovation | Serie documental premium sobre innovación",
+    "defaultTitle": "Chronicles of Innovation | Serie documental sobre innovación",
     "titleTemplate": "%s | Chronicles of Innovation",
-    "description": "Serie documental premium sobre las innovaciones que dieron forma a la humanidad, de la Revolución Industrial a la Era Digital.",
-    "ogDescription": "La serie documental premium sobre historias de innovación de todo el mundo. Explorando los avances que dieron forma a la humanidad.",
+    "description": "Serie documental sobre las innovaciones que dieron forma a la humanidad, de la Revolución Industrial a la Era Digital.",
+    "ogDescription": "La serie documental sobre historias de innovación de todo el mundo. Explorando los avances que dieron forma a la humanidad.",
     "twitterTitle": "Chronicles of Innovation | Serie documental sobre innovación",
-    "twitterDescription": "La serie documental premium sobre historias de innovación de todo el mundo.",
-    "homeDescription": "Documentales premium sobre las innovaciones que dieron forma a la humanidad: electricidad, vuelo, penicilina, el contenedor marítimo y más.",
+    "twitterDescription": "La serie documental sobre historias de innovación de todo el mundo.",
+    "homeDescription": "Documentales sobre las innovaciones que dieron forma a la humanidad: electricidad, vuelo, penicilina, el contenedor marítimo y más.",
     "archiveTitle": "El Archivo",
     "archiveDescription": "Busca y explora nuestro archivo curado del progreso humano, a lo largo de las eras Industrial, Atómica y Digital.",
     "timelineTitle": "La Crónica: una línea de tiempo de la innovación",
@@ -29,7 +29,7 @@
       "Chronicles of Innovation",
       "historias de innovación"
     ],
-    "ogImageAlt": "Chronicles of Innovation, la serie documental premium sobre las innovaciones que dieron forma al mundo moderno"
+    "ogImageAlt": "Chronicles of Innovation, la serie documental sobre las innovaciones que dieron forma al mundo moderno"
   },
   "nav": {
     "home": "Inicio",
@@ -94,7 +94,7 @@
     "biotech": "Biotecnología"
   },
   "home": {
-    "heroKicker": "Era I: La Era de la Electricidad",
+    "heroKicker": "La Era Industrial | Episodio 001",
     "heroTitle": "Bombilla y electricidad:|La <em>batalla oculta</em> entre Edison y Tesla",
     "heroBlurb": "La corriente que alimenta tu mundo se decidió en una guerra. Descubre la feroz rivalidad entre Thomas Edison y Nikola Tesla, la batalla por iluminar a la humanidad y adueñarse del futuro.",
     "heroAlt": "El taller de máquinas de Thomas Edison, iluminado por las primeras lámparas eléctricas",
@@ -132,7 +132,10 @@
     "alreadyText": "Tu correo ya está registrado de forma segura en nuestro registro.",
     "another": "Suscribir otro",
     "different": "Suscribir otro correo",
-    "error": "Algo salió mal. Inténtalo de nuevo."
+    "error": "Algo salió mal. Inténtalo de nuevo.",
+    "note": "Un correo por cada episodio nuevo. Sin spam.",
+    "privacyPrefix": "Consulta nuestra",
+    "privacyLink": "Política de privacidad"
   },
   "archive": {
     "kicker": "El Archivo",
@@ -235,7 +238,13 @@
     "joinDiscussion": "Únete a la conversación",
     "jobTitle": "Curador ejecutivo y fundador",
     "home": "Inicio",
-    "archive": "Archivo"
+    "archive": "Archivo",
+    "shareLabel": "Comparte este episodio",
+    "shareWhatsApp": "WhatsApp",
+    "shareX": "X",
+    "shareLinkedIn": "LinkedIn",
+    "copyLink": "Copiar enlace",
+    "linkCopied": "Enlace copiado"
   },
   "episodes": {
     "fritz-haber": {

@@ -1,13 +1,13 @@
 {
   "meta": {
     "siteName": "Chronicles of Innovation",
-    "defaultTitle": "Chronicles of Innovation | Série documentaire premium sur l'innovation",
+    "defaultTitle": "Chronicles of Innovation | Série documentaire sur l'innovation",
     "titleTemplate": "%s | Chronicles of Innovation",
-    "description": "Série documentaire premium sur les innovations qui ont façonné l'humanité, de la révolution industrielle à l'ère numérique.",
-    "ogDescription": "La série documentaire premium sur les histoires d'innovation du monde entier. À la découverte des avancées qui ont façonné l'humanité.",
+    "description": "Série documentaire sur les innovations qui ont façonné l'humanité, de la révolution industrielle à l'ère numérique.",
+    "ogDescription": "La série documentaire sur les histoires d'innovation du monde entier. À la découverte des avancées qui ont façonné l'humanité.",
     "twitterTitle": "Chronicles of Innovation | Série documentaire sur l'innovation",
-    "twitterDescription": "La série documentaire premium sur les histoires d'innovation du monde entier.",
-    "homeDescription": "Des documentaires premium sur les innovations qui ont façonné l'humanité : électricité, vol, pénicilline, conteneur maritime et bien plus.",
+    "twitterDescription": "La série documentaire sur les histoires d'innovation du monde entier.",
+    "homeDescription": "Des documentaires sur les innovations qui ont façonné l'humanité : électricité, vol, pénicilline, conteneur maritime et bien plus.",
     "archiveTitle": "Les Archives",
     "archiveDescription": "Recherchez et explorez nos archives choisies du progrès humain, à travers les ères industrielle, atomique et numérique.",
     "timelineTitle": "La Chronique : une frise de l'innovation",
@@ -29,7 +29,7 @@
       "Chronicles of Innovation",
       "histoires d'innovation"
     ],
-    "ogImageAlt": "Chronicles of Innovation, la série documentaire premium sur les innovations qui ont façonné le monde moderne"
+    "ogImageAlt": "Chronicles of Innovation, la série documentaire sur les innovations qui ont façonné le monde moderne"
   },
   "nav": {
     "home": "Accueil",
@@ -94,7 +94,7 @@
     "biotech": "Biotechnologie"
   },
   "home": {
-    "heroKicker": "Ère I : L'âge de l'électricité",
+    "heroKicker": "L'âge industriel | Épisode 001",
     "heroTitle": "Ampoule et électricité :|La <em>bataille cachée</em> d'Edison et Tesla",
     "heroBlurb": "Le courant qui alimente votre monde a été décidé par une guerre. Découvrez la féroce rivalité entre Thomas Edison et Nikola Tesla, la bataille pour éclairer l'humanité et s'emparer de l'avenir.",
     "heroAlt": "L'atelier de machines de Thomas Edison, éclairé par les premières lampes électriques",
@@ -132,7 +132,10 @@
     "alreadyText": "Votre adresse e-mail est déjà enregistrée en toute sécurité dans notre registre.",
     "another": "En inscrire une autre",
     "different": "Inscrire une autre adresse",
-    "error": "Une erreur s'est produite. Veuillez réessayer."
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "note": "Un e-mail par nouvel épisode. Pas de spam.",
+    "privacyPrefix": "Consultez notre",
+    "privacyLink": "Politique de confidentialité"
   },
   "archive": {
     "kicker": "Les Archives",
@@ -235,7 +238,13 @@
     "joinDiscussion": "Rejoindre la discussion",
     "jobTitle": "Curateur exécutif et fondateur",
     "home": "Accueil",
-    "archive": "Archives"
+    "archive": "Archives",
+    "shareLabel": "Partager cet épisode",
+    "shareWhatsApp": "WhatsApp",
+    "shareX": "X",
+    "shareLinkedIn": "LinkedIn",
+    "copyLink": "Copier le lien",
+    "linkCopied": "Lien copié"
   },
   "episodes": {
     "fritz-haber": {

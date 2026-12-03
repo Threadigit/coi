@@ -108,6 +108,7 @@ export default async function EpisodePage({ params }: { params: Promise<Params> 
           "@type": "Person", "@id": `${SITE}/#toluadetuyi`, "name": "Tolu Adetuyi", "url": `${SITE}/about`, "jobTitle": u.jobTitle,
           "sameAs": ["https://www.adetuyi.com", "https://www.linkedin.com/in/adetuyitolu/", "https://x.com/AdetuyiTolu", "https://www.youtube.com/@adetuyitolu"],
         },
+        "author": { "@id": `${SITE}/#toluadetuyi` },
         "isPartOf": { "@type": "CreativeWorkSeries", "name": "Chronicles of Innovation", "url": SITE },
         "about": d.about.map((a) => ({ "@type": a.type, "name": a.name, "sameAs": a.sameAs })),
         ...(d.chapters && e.chapterTitles && d.durationSeconds
@@ -171,9 +172,6 @@ export default async function EpisodePage({ params }: { params: Promise<Params> 
                   <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1", fontSize: 22 }}>play_arrow</span>
                   {u.watchTheFeature}
                 </a>
-                <Link href={localizedPath(lang, "/about")} className="font-label text-[12px] tracking-[0.04em] text-on-surface/55 hover:text-primary transition-colors">
-                  {u.curatedBy} <span className="text-secondary">Tolu Adetuyi</span>
-                </Link>
               </div>
             </div>
           </div>
